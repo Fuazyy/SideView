@@ -9,7 +9,6 @@ Download [Sideview-Windows-x64.zip](https://github.com/Fuazyy/SideView/releases/
 > [!IMPORTANT]
 > **Keep Sideview closed during VALORANT.** [Riot’s VALORANT policy](https://developer.riotgames.com/docs/valorant) lists overlays that give immediate live directions such as “go here now” among unapproved uses. Live drawings can serve that purpose.
 >
-> For **Escape from Tarkov**, [BattlEye’s FAQ](https://www.battleye.com/support/faq/) says ordinary non-cheat overlays are generally supported unless the game developer decides otherwise. That guidance does not specifically approve Sideview or live drawing. Check the game’s rules before use. An anti-cheat system could still block or flag Sideview.
 
 The portable build is unsigned. [Windows Smart App Control](https://support.microsoft.com/en-gb/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions) can block it. Keep protection enabled if Windows blocks the app and request a trusted, signed release.
 
