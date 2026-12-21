@@ -1,0 +1,168 @@
+Sideview 0.5.0  |  Windows x64
+==============================
+
+Extract the ZIP, open the extracted folder and run Sideview.exe.
+No installer or Rust setup is needed. Use this version on both PCs.
+
+Before you play
+---------------
+
+Keep Sideview closed during VALORANT. Riot lists overlays giving immediate
+live directions such as "go here now" among unapproved uses.
+https://developer.riotgames.com/docs/valorant
+
+For Escape from Tarkov, BattlEye generally supports non-cheat overlays,
+but game developers can set other rules. This does not mean Sideview or
+live drawing is approved. No one can guarantee an overlay will go unflagged.
+Check the game's rules before use.
+https://www.battleye.com/support/faq/
+
+Watch a Discord stream
+----------------------
+
+1. In Discord, watch a screen share and select Pop Out. Turn off Stay On
+   Top in Discord. Leave the pop-out playing behind your other windows.
+2. In Sideview, select the pop-out in Stream window. Click Show overlay.
+3. Adjust Width and Transparency. At 0% the preview is solid. At 100%
+   it disappears when locked. Click Edit overlay to move or crop it.
+
+   Drag                 Move the preview on the primary monitor
+   Mouse wheel          Zoom at the pointer from 100% to 400%
+   Shift + drag         Pan inside a cropped or zoomed picture
+   Ctrl + drag          Crop to the selected area
+   Reset view           Restore the full picture in the same position
+
+4. Right-click the preview to lock it so clicks pass through. Minimize
+   the Sideview controls if needed. Use Borderless or Windowed mode.
+
+If the preview freezes, restore the Discord pop-out and check playback.
+Exclusive fullscreen can cover the preview.
+
+Try drawing by yourself
+-----------------------
+
+1. While disconnected, open Live drawing and select Solo test. This
+   works offline without a second PC, Discord or an invite.
+2. Press Ctrl + Shift + F4 and drag a small rectangle in a corner.
+3. Press Ctrl + Shift + F6 and draw inside it. The full-screen copy
+   shows what a friend would see. Ctrl + Shift + F5 toggles that copy.
+4. Press Ctrl + Shift + F3 to use your entire primary monitor. Solo test
+   now shows only the incoming copy. Show incoming if it is hidden.
+5. Press Esc to stop drawing. Stop test clears the marks and restores
+   your previous incoming visibility.
+
+Save a friend once
+------------------
+
+1. Both people open Live drawing and click Friends. Setup needs internet.
+   Each enters a local name for the other person. The names can differ.
+2. Agree privately on a new, unique password of 8 to 128 characters.
+   Type the same password on both PCs. Avoid reusing account passwords.
+3. One person clicks Create code and then Copy code when ready. Send
+   the complete SVF- code privately and stay connected. Share the
+   password separately.
+4. The other person copies just the code and clicks Join with code in
+   Friends. Wait for Paired. Check that both PCs saved the new friend.
+
+Next time, open Live drawing and click Friends on both PCs. Select each
+other in the saved list. Either person can click Host. Once the host is
+waiting, the other clicks Join. No new code is needed. If the 10-minute
+wait expires, start hosting again.
+
+You can save 12 friends per Windows user. Forget removes a local entry.
+To change the password, both people use Forget and set up the pair again.
+Saved sessions use the internet relay selected during setup. Pair again
+if the relay changes or one of you loses the saved profile.
+
+Connect just once
+-----------------
+
+To skip saving a friend, open Live drawing and click Internet invite.
+Wait for Internet and click Copy invite. Send the full SV2- code privately
+as its own message. Stay connected. The other person copies the message
+and clicks Join from clipboard. Wait for Paired.
+
+An invite works once and expires in 10 minutes. Anyone with an ordinary
+invite can join while it is valid. The LAN button is for reachable PCs
+on the same local network. LAN invites include private IPv4 addresses.
+
+If the relay is unreachable, check both internet connections. If the host
+is unreachable, check that the host is waiting or swap roles. If the code
+expired, create a new one. A drawing zone is optional until you draw.
+
+Draw together
+-------------
+
+One session works both ways. Each person's marks scale to the other
+person's primary screen. Share the full game or app window filling that
+display. Sharing the app in Discord helps avoid sending overlays back.
+
+Choose a zone on the PC where you want to draw.
+
+* Select zone lets you drag over the whole video. Leave out black bars,
+  controls and other streams. Reselect after moving the video.
+* Use preview follows the Sideview preview as you move or resize it.
+  Crop out borders and keep zoom at 100% to show the entire frame.
+* Monitor 1:1 uses the entire primary monitor.
+
+Press Ctrl + Shift + F6 and drag in the blue frame. The Sideview panel
+stays clickable even inside the zone. Move it by its title bar, change
+your brush or minimize it to draw where it was. Ink skips the panel.
+
+Choose Pen or Highlight to draw freehand. Drag to make a Line, Arrow,
+Box or Oval. Pick a color, tip shape, size and opacity. Eraser removes
+your own ink. Try Auto-fade at 2 seconds for a moving trail. The start
+of a long stroke fades while you keep drawing. Shapes fade together.
+Move the slider fully left to keep new marks.
+
+Use Undo, Redo or Clear mine to change your marks on both screens.
+Ctrl + Z, Ctrl + Y and Ctrl + Delete do the same while the drawing
+surface or panel has focus. Hide incoming hides the other person's
+marks on your PC. Disconnect ends the session and clears the canvas.
+
+Press Esc, right-click inside the zone or toggle draw mode to stop.
+Drawing, selecting a zone and editing the preview can take focus and
+intercept clicks. Stop drawing and lock the preview before resuming play.
+
+Default shortcuts
+-----------------
+
+Ctrl + Shift + F3    Use the whole primary monitor as the zone
+Ctrl + Shift + F4    Select a new drawing zone
+Ctrl + Shift + F5    Hide or show incoming drawings
+Ctrl + Shift + F6    Enter or leave draw mode
+Ctrl + Shift + F7    Edit or lock the preview
+Ctrl + Shift + F8    Show or hide the preview
+Ctrl + Shift + F9    Cycle corners
+Ctrl + Shift + F10   Cycle widths
+
+Reselecting a zone while drawing keeps draw mode active. Esc during
+selection keeps the previous zone. To change shortcuts, open Keybinds,
+click a shortcut, press a new combination and click Save changes.
+These keys work even when minimized. Avoid conflicts with other apps.
+Click X to unbind, Esc to cancel recording or Restore defaults to reset.
+
+Your data
+---------
+
+Sideview uses Windows desktop thumbnails and separate overlay windows.
+It exchanges drawing commands over encrypted QUIC. Discord handles voice
+and video. Your friend cannot control your mouse through Sideview.
+Direct connections may reveal your IP address to the other person.
+Public relays see connection metadata and can be unavailable.
+
+Settings live in %LOCALAPPDATA%\Sideview. Windows protects friends.dat,
+including passwords and pairing keys, for the current Windows user.
+Other software running as that user may also be able to read them.
+Sideview starts disconnected and does not save drawings or invites.
+Codes may remain in clipboard history or chat. Keep all passwords, codes
+and profiles private. Share only the original release ZIP.
+
+Windows protection
+------------------
+
+This build is unsigned. Windows Smart App Control can block a new app
+when it cannot verify its reputation or publisher. If Windows blocks it,
+keep protection enabled and request a trusted, signed release.
+
+https://learn.microsoft.com/windows/apps/develop/smart-app-control/code-signing-for-smart-app-control

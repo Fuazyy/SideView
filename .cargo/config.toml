@@ -1,0 +1,4 @@
+# With this combination of Win32 bindings, GNU ld can produce a broken
+# import table. Use Rust's bundled LLD for the Windows GNU target.
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "link-self-contained=yes", "-C", "linker=rust-lld", "-C", "linker-flavor=ld.lld"]
