@@ -1,0 +1,10 @@
+/target/
+/Sideview.exe
+/Sideview-Windows-*.zip
+/friends.dat*
+/settings.txt
+/keybinds.txt
+/drawing.txt
+*.pfx
+*.p12
+.env
